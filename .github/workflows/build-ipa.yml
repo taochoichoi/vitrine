@@ -20,7 +20,11 @@ jobs:
   build:
     runs-on: macos-latest
     steps:
-      - uses: actions/checkout@v5
+      - name: Checkout Vitrine Beta 17
+        uses: actions/checkout@v5
+        with:
+          repository: meownyaaa/vitrine
+          ref: 1.0.0-beta.17
 
       - uses: levibostian/action-hide-sensitive-inputs@v1
 
